@@ -11,6 +11,10 @@ def driver():
 
     options.add_argument("--start-maximized")
 
+    options.add_argument("--incognito")
+    
+    options.add_argument("--guest")
+
     # Disable password manager popup
     options.add_experimental_option(
         "prefs",
