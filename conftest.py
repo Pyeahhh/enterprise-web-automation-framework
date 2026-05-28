@@ -11,6 +11,21 @@ def driver():
 
     options.add_argument("--start-maximized")
 
+    # Disable password manager popup
+    options.add_experimental_option(
+        "prefs",
+        {
+            "credentials_enable_service": False,
+            "profile.password_manager_enabled": False
+        }
+    )
+
+    # Disable automation infobars
+    options.add_experimental_option(
+        "excludeSwitches",
+        ["enable-automation"]
+    )
+
     driver = webdriver.Chrome(
         service=Service(ChromeDriverManager().install()),
         options=options
