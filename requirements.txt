@@ -1,0 +1,9 @@
+selenium
+pytest
+webdriver-manager
+allure-pytest
+requests
+beautifulsoup4
+opencv-python
+pandas
+pytest-xdist
